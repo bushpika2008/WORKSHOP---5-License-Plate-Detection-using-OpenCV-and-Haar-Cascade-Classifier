@@ -154,6 +154,3 @@ else:
 The license plate detection experiment was performed using OpenCV and the Haar Cascade Classifier. The detected license plate region was highlighted using a bounding box and saved as an output image.
 
 
-Haar Cascade Classifier: https://github.com/opencv/opencv/tree/master/data/haarcascades
-
-**Platform:** Anaconda + Jupyter Notebook
