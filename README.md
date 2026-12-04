@@ -1,4 +1,4 @@
-# WORKSHOP---5-License-Plate-Detection-using-OpenCV-and-Haar-Cascade-Classifier# WORKSHOP 5 :License Plate Detection Using OpenCV and Haar Cascade Classifier
+# WORKSHOP---5-License-Plate-Detection-using-OpenCV-and-Haar-Cascade-Classifier
 # NAME : BUSHPIKA C
 # REG NO : 212225230038
 
