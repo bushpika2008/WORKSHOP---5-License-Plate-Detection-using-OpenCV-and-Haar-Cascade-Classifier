@@ -141,6 +141,8 @@ else:
     plt.show()
 ~~~
 ### output :
+<img width="507" height="495" alt="image" src="https://github.com/user-attachments/assets/b449fe98-986d-4fd1-bfad-380190f9e5c4" />
+
 <img width="560" height="801" alt="image" src="https://github.com/user-attachments/assets/6f7f341c-cd2d-45a5-869c-5421a51e7425" /><br>
 
 
